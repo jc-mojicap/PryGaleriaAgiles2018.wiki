@@ -1,2 +1,2 @@
-Modelo entidad relación de la galería ![MER base de datos](https://imgur.com/hMzcVFW).
-
+Modelo entidad relación de la galería 
+![](https://imgur.com/hMzcVFW)
