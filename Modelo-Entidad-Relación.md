@@ -1,2 +1,2 @@
 Modelo entidad relación de la galería 
-![](https://imgur.com/hMzcVFW)
+![](https://i.imgur.com/hMzcVFW.png)
