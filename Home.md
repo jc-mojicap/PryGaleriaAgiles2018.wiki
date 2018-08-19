@@ -1,1 +1,2 @@
-Welcome to the PryGaleriaAgiles2018 wiki!
+# Modelo entidad relación
+![mer](https://i.imgur.com/xLr7LQJ.png)
